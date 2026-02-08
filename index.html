@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon - Adopt An Element Project</title>
+  <meta name="description"
+    content="A comprehensive digital presentation on the element Neon (Ne) for the Adopt An Element Project." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;400;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Animated Background Decor -->
+  <div class="bg-blob blob-1"></div>
+  <div class="bg-blob blob-2"></div>
+  <div class="bg-blob blob-3"></div>
+
+  <div id="app">
+    <div class="slides-container">
+      <!-- Slide 1: Title -->
+      <section class="slide active" id="slide-1">
+        <div class="glass-card title-card">
+          <h1 class="element-text">CERIUM</h1>
+          <p class="symbol">Ce</p>
+          <div class="student-info">
+            <p class="student-name" id="student-name-display">Aiden Bender</p>
+            <p class="class-period" id="class-period-display">Class Period</p>
+          </div>
+          <p class="project-title">ADOPT AN ELEMENT PROJECT</p>
+        </div>
+        <div class="bg-decoration"></div>
+      </section>
+
+      <!-- Slide 2: Purpose -->
+      <section class="slide" id="slide-2">
+        <div class="content-layout">
+          <div class="text-content">
+            <h2>Purpose & Goals</h2>
+            <ul class="glass-list">
+              <li><span>1</span> Explore physical and chemical properties of Cerium.</li>
+              <li><span>2</span> Understand atomic structure and history.</li>
+              <li><span>3</span> Present information about its applications in technology.</li>
+            </ul>
+          </div>
+          <div class="image-content element-glow-img" id="element-image-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Cerium2.jpg" alt="Pure Cerium Metal Sample" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 3: Atomic Structure -->
+      <section class="slide" id="slide-3">
+        <h2>Atomic Structure</h2>
+        <div class="stats-grid">
+          <div class="stat-card element-border">
+            <h3>Atomic Number</h3>
+            <p class="stat-value">58</p>
+          </div>
+          <div class="stat-card element-border">
+            <h3>Mass Number</h3>
+            <p class="stat-value">~140</p>
+            <p class="note">Atomic Mass: 140.116 amu</p>
+          </div>
+          <div class="stat-card element-border">
+            <h3>Protons</h3>
+            <p class="stat-value">58</p>
+          </div>
+          <div class="stat-card element-border">
+            <h3>Neutrons</h3>
+            <p class="stat-value">82</p>
+          </div>
+          <div class="stat-card element-border">
+            <h3>Electrons</h3>
+            <p class="stat-value">58</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 4: Bohr Model -->
+      <section class="slide" id="slide-4">
+        <div class="content-layout reverse">
+          <div class="text-content">
+            <h2>Bohr Model</h2>
+            <p>Cerium is a <strong>Lanthanide</strong> with a complex electron shell structure.</p>
+            <ul class="compact-list">
+              <li><strong>Shell 1:</strong> 2</li>
+              <li><strong>Shell 2:</strong> 8</li>
+              <li><strong>Shell 3:</strong> 18</li>
+              <li><strong>Shell 4:</strong> 19</li>
+              <li><strong>Shell 5:</strong> 9</li>
+              <li><strong>Shell 6:</strong> 2</li>
+            </ul>
+          </div>
+          <div class="bohr-container" id="bohr-model">
+            <!-- Animated with JS/CSS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 5: Electron Configuration -->
+      <section class="slide" id="slide-5">
+        <div class="glass-card wide">
+          <h2>Electron Configuration</h2>
+          <div class="configuration-box">
+            <code class="config-code">[Xe] 4f<sup>1</sup> 5d<sup>1</sup> 6s<sup>2</sup></code>
+          </div>
+          <p class="explanation">The presence of electrons in the 4f and 5d orbitals gives Cerium its unique chemical
+            flexibility.</p>
+        </div>
+      </section>
+
+      <!-- Slide 6: Physical Properties -->
+      <section class="slide" id="slide-6">
+        <h2>Physical Properties</h2>
+        <div class="properties-grid">
+          <div class="prop-item element-item">
+            <label>Melting Point</label>
+            <span>799 °C (1416 °F)</span>
+          </div>
+          <div class="prop-item element-item">
+            <label>Boiling Point</label>
+            <span>3443 °C (6224 °F)</span>
+          </div>
+          <div class="prop-item element-item">
+            <label>Density</label>
+            <span>6.17 g/cm³</span>
+          </div>
+          <div class="prop-item element-item">
+            <label>Hardness</label>
+            <span>~2.5 (Mohs Scale)</span>
+          </div>
+          <div class="prop-item element-item">
+            <label>State (Room Temp)</label>
+            <span>Solid</span>
+          </div>
+          <div class="prop-item element-item">
+            <label>Appearance</label>
+            <span>Shiny, silvery metal</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 7: Chemical Properties -->
+      <section class="slide" id="slide-7">
+        <div class="content-layout">
+          <div class="text-content">
+            <h2>Chemical Properties</h2>
+            <div class="property-block">
+              <h3><span class="shield-icon">🛡️</span> Reactivity</h3>
+              <p>Very reactive metal. Reacts violently with water in powdered form and oxidizes quickly in air.</p>
+            </div>
+            <div class="property-block">
+              <h3><span class="fire-icon">🔥</span> Flammability</h3>
+              <p>Highly flammable, especially as a powder. It can spontaneously ignite when scratched or cut
+                (pyrophoric).</p>
+            </div>
+          </div>
+          <div class="decoration-side">
+            <div class="noble-gas-badge">Lanthanide</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 8: History & Discovery -->
+      <section class="slide" id="slide-8">
+        <div class="glass-card">
+          <h2>History & Discovery</h2>
+          <div class="discovery-timeline">
+            <div class="year">1803</div>
+            <p class="discovery-text">Discovered independently by <strong>Jöns Jacob Berzelius</strong>, <strong>Carl
+                Gustaf Mosander</strong>, and <strong>Martin Heinrich Klaproth</strong>.</p>
+            <p class="discovery-method">Discovered in Germany and Sweden while studying mineral deposits and isolating
+              new elements.</p>
+            <p class="etymology">Named after the dwarf planet <strong>Ceres</strong>, which was discovered just two
+              years earlier in 1801.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 9: Applications & Uses -->
+      <section class="slide" id="slide-9">
+        <h2>Applications & Uses</h2>
+        <div class="uses-carousel">
+          <div class="use-card element-border">
+            <div class="icon">🚗</div>
+            <h3>Catalytic Converters</h3>
+            <p>Cerium oxide is vital for reducing harmful vehicle emissions in exhaust systems.</p>
+          </div>
+          <div class="use-card element-border">
+            <div class="icon">🔍</div>
+            <h3>Glass Polishing</h3>
+            <p>Used as a high-precision abrasive for polishing glass, mirrors, and lenses.</p>
+          </div>
+          <div class="use-card element-border">
+            <div class="icon">⚡</div>
+            <h3>Lighter Flints</h3>
+            <p>A key component in ferrocerium alloys used to create sparks in lighters.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 10: Fun Facts -->
+      <section class="slide" id="slide-10">
+        <h2>Fun Facts</h2>
+        <div class="facts-list">
+          <div class="fact-card">
+            <p>Cerium is the most abundant of the rare-earth elements, making up about 0.0046% of Earth's crust.</p>
+          </div>
+          <div class="fact-card">
+            <p>It is "pyrophoric," meaning it can spontaneously ignite in air when scratched or powdered.</p>
+          </div>
+          <div class="fact-card">
+            <p>The name origin traces back to the Roman goddess of agriculture, Ceres.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 11: Citations -->
+      <section class="slide" id="slide-11">
+        <div class="glass-card">
+          <h2>Citations & Sources</h2>
+          <ul class="mla-citations">
+            <li>Gray, Theodore W. <em>The Photographic Card Deck of the Elements.</em> 2008.</li>
+            <li>"Cerium - Element Information, Properties and Uses." <em>Royal Society of Chemistry</em>, rsc.org.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <!-- Controls -->
+    <div class="navigation-controls">
+      <button id="prev-btn" class="nav-btn">&larr;</button>
+      <div class="pagination">
+        <span id="current-slide">1</span> / <span id="total-slides">11</span>
+      </div>
+      <button id="next-btn" class="nav-btn">&rarr;</button>
+    </div>
+
+    <div class="progress-bar">
+      <div id="progress" class="progress-fill"></div>
+    </div>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
